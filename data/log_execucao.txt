@@ -1,0 +1,29 @@
+=== Problema 1: O Custo de Operacoes Teoricas vs. Tempo Real (N=30000) ===
+
+Algoritmo       Cenario         Tempo (s)        Comparacoes             Trocas
+bubblesort      aleatorio        0.241907          449889936          225717712
+insertionsort   aleatorio        0.066110          225747699          225717712
+selectionsort   aleatorio        0.657971          449985000              29990
+bubblesort      ordenado         0.000008              29999                  0
+insertionsort   ordenado         0.000010              29999                  0
+selectionsort   ordenado         0.610033          449985000                  0
+bubblesort      inverso          0.129655          449985000          449985000
+insertionsort   inverso          0.127308          449985000          449985000
+selectionsort   inverso          0.658974          449985000              15000
+
+Dados gravados em data/problema1.csv
+
+=== Problema 2: O Desafio do Quicksort Classico (N=5000, vetor ordenado, 10 execucoes) ===
+
+heapsort   tempo medio: 0.000167700 s | desvio padrao: 0.000007818 s | comparacoes: 112126 | trocas: 60932
+quicksort  tempo medio: 0.004726300 s | desvio padrao: 0.000046564 s | comparacoes: 12497500 | trocas: 0
+
+Dados gravados em data/problema2.csv
+
+=== Problema 3: Dados Quase-Ordenados e o Shellsort (N=50000, 0,5% trocado) ===
+
+Algoritmo            Tempo (s)        Comparacoes             Trocas
+insertionsort         0.000017              50249                250
+shellsort             0.000216             700256                250
+
+Dados gravados em data/problema3.csv

@@ -1,0 +1,10 @@
+algoritmo,cenario,tempo_segundos,comparacoes,trocas
+bubblesort,aleatorio,0.241907,449889936,225717712
+insertionsort,aleatorio,0.066110,225747699,225717712
+selectionsort,aleatorio,0.657971,449985000,29990
+bubblesort,ordenado,0.000008,29999,0
+insertionsort,ordenado,0.000010,29999,0
+selectionsort,ordenado,0.610033,449985000,0
+bubblesort,inverso,0.129655,449985000,449985000
+insertionsort,inverso,0.127308,449985000,449985000
+selectionsort,inverso,0.658974,449985000,15000

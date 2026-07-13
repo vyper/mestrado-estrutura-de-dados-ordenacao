@@ -1,0 +1,3 @@
+algoritmo,tempo_segundos,comparacoes,trocas
+insertionsort,0.000017,50249,250
+shellsort,0.000216,700256,250
